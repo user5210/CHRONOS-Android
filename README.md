@@ -1,3 +1,25 @@
+<div align="center">
+
+<img src="chronos-cover.png" width="100%">
+
+# CHRONOS
+
+### Biometric Completion Protocol
+
+</div>
+
+---
+
+## Application Screenshots
+
+<div align="center">
+
+<img src="chronos-interface.png" width="45%">
+<img src="chronos-projection.png" width="45%">
+
+</div>
+
+---
 # CHRONOS
 
 ### Biometric Completion Protocol
